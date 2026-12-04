@@ -1,7 +1,7 @@
 # APS journals
 "PRL":
   url: https://journals.aps.org/prl/
-  color: "#2e7d32" # dark green
+  color: "#005c9f" # APS logo blue
 
 "PRA":
   url: https://journals.aps.org/pra/
